@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoja de Vida - D&D Character Sheet</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=MedievalSharp&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="sheet-container">
+    
+    <!-- ENCABEZADO / DATOS DEL PERSONAJE -->
+    <header class="character-header">
+      <div class="character-name">
+        <label>Nombre del Aventurero</label>
+        <input type="text" value="Tiago Gimenez" placeholder="Ej. Gandalf el Gris">
+      </div>
+      
+      <div class="header-fields">
+        <div class="field">
+          <label>Clase y Nivel</label>
+          <input type="text" value="Desarrollador Web" placeholder="Ej. Mago Nv. 10">
+        </div>
+        <div class="field">
+          <label>Trasfondo</label>
+          <input type="text" value="-----------" placeholder="Ej. Erudito">
+        </div>
+        <div class="field">
+          <label>Alineamiento</label>
+          <input type="text" value="Neutral Bueno" placeholder="Ej. Neutral Bueno">
+        </div>
+        <div class="field">
+          <label>Contacto / Email</label>
+          <input type="text" value="tiagogimenez0001@gmail.com" placeholder="Correo electrónico">
+        </div>
+        <div class="field">
+          <label>Ubicación</label>
+          <input type="text" value="Joaquin Suarez, Uruguay" placeholder="Ubicación actual">
+        </div>
+        <div class="field">
+          <label>Enlace / Portfolio</label>
+          <input type="text" value="en proceso" placeholder="Enlace a proyectos">
+        </div>
+      </div>
+    </header>
+
+    <!-- CUERPO PRINCIPAL -->
+    <div class="grid-layout">
+      
+      <!-- COLUMNA IZQUIERDA: ATRIBUTOS Y HABILIDADES -->
+      <aside class="left-column">
+        
+        <div class="section-title">Atributos</div>
+        <p class="section-subtitle">(Haz clic en uno para lanzar D20)</p>
+        
+        <div class="attributes-grid">
+          <div class="attr-card" data-attr="Fuerza" data-mod="+2">
+            <span class="attr-label">Fuerza (STR)</span>
+            <span class="attr-score">14 (+2)</span>
+            <span class="attr-sub">Trabajo en solitario</span>
+          </div>
+          <div class="attr-card" data-attr="Destreza" data-mod="+4">
+            <span class="attr-label">Destreza (DEX)</span>
+            <span class="attr-score">18 (+4)</span>
+            <span class="attr-sub"></span>
+          </div>
+          <div class="attr-card" data-attr="Constitución" data-mod="+3">
+            <span class="attr-label">Constitución (CON)</span>
+            <span class="attr-score">18 (+3)</span>
+            <span class="attr-sub">Resistencia </span>
+          </div>
+          <div class="attr-card" data-attr="Inteligencia" data-mod="+5">
+            <span class="attr-label">Inteligencia (INT)</span>
+            <span class="attr-score">15 (+5)</span>
+            <span class="attr-sub">Resolución de problemas de forma creativa y Programación</span>
+          </div>
+          <div class="attr-card" data-attr="Sabiduría" data-mod="+2">
+            <span class="attr-label">Sabiduría (WIS)</span>
+            <span class="attr-score">8 (+2)</span>
+            <span class="attr-sub">detección de Errores en codigo de servidores echos con java y javascript</span>
+          </div>
+          <div class="attr-card" data-attr="Carisma" data-mod="+3">
+            <span class="attr-label">Carisma (CHA)</span>
+            <span class="attr-score">18 (+3)</span>
+            <span class="attr-sub">
+              un buen trato con los demás y habilidades de comunicación efectiva
+            </span>
+          </div>
+        </div>
+
+        <div class="panel skills-panel">
+          <h3>Competencias & Magias (Skills)</h3>
+          <ul>
+            <li><span class="proficient">◆</span> <strong>Lenguajes:</strong> Python, Java, JavaScript, HTML/CSS</li>
+            <li><span class="proficient">◆</span> <strong>Herramientas:</strong> Git, VS Code</li>
+            <li><span class="proficient">◇</span> <strong>Idiomas:</strong> Español (Nativo), Inglés (basico/minimo)</li>
+          </ul>
+        </div>
+
+      </aside>
+
+      <!-- COLUMNA DERECHA: EXPERIENCIA Y PROYECTOS -->
+      <main class="right-column">
+        
+        <div class="panel">
+          <h3>Historial de Misiones (Experiencia Laboral)</h3>
+          
+          <div class="quest-item">
+            <div class="quest-header">
+              <h4>Meta Principal: Desarrollador Web Profesional</h4>
+              <span class="quest-date">2026 - Presente</span>
+            </div>
+            <ul>
+              <li>Mejrando en creación de automatizaciones mediante scripts en Python.</li>
+              <li>Desarrollo de aplicaciones web interactivas y funcionales.</li>
+            </ul>
+          </div>
+
+          <div class="quest-item">
+            <div class="quest-header">
+              <h4>Misión Secundaria: diseño de interfaces de servidores de minecraft a gran escala</h4>
+              <span class="quest-date">2025 - 2026</span>
+            </div>
+            <p class="quest-sub"></p>
+            <ul>
+              <li>Diseño e implementación de interfaces web adaptativas y personalizadas.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Instrucción de la Torre (Educación)</h3>
+          
+          <div class="quest-item">
+            <div class="quest-header">
+              <h4>Robotica y Automatismo</h4>
+              <span class="quest-date">2026 - Presente</span>
+            </div>
+            <p class="quest-sub">Instituto Tecnológico Superior "Arias Balparda"</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Artefactos & Proyectos Destacados</h3>
+          <p>bots de Discord, servidores de Minecraft , app web , sitio web , modelado 3D avanzado</p>
+        </div>
+
+      </main>
+
+    </div>
+  </div>
+
+  <!-- CONSOLA INTERACTIVA DE DADOS (FLOTANTE) -->
+  <div id="dice-console">
+    <div class="console-header">🎲 Tirada de Dados (D20)</div>
+    <div id="console-output">Haz clic en un atributo para lanzar un dado D20...</div>
+  </div>
+
+  <!-- SCRIPT INTERACTIVO -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const attrCards = document.querySelectorAll(".attr-card");
+      const output = document.getElementById("console-output");
+
+      attrCards.forEach(card => {
+        card.addEventListener("click", () => {
+          const attrName = card.dataset.attr || card.querySelector(".attr-label").textContent;
+          const modText = card.dataset.mod || "+0";
+          const modifier = parseInt(modText, 10);
+
+          output.style.opacity = "0.4";
+
+          setTimeout(() => {
+            const d20Roll = Math.floor(Math.random() * 20) + 1;
+            const total = d20Roll + modifier;
+            
+            let resultHtml = `<strong>${attrName}</strong>: Sacaste <strong>${d20Roll}</strong> `;
+            resultHtml += `(${modifier >= 0 ? "+" : ""}${modifier}) = <span class="roll-total">${total}</span>`;
+
+            if (d20Roll === 20) {
+              resultHtml += "<br><span class='crit-success'>¡ÉXITO CRÍTICO! 🎯</span>";
+            } else if (d20Roll === 1) {
+              resultHtml += "<br><span class='crit-failure'>¡PIFIA CRÍTICA! 💀</span>";
+            }
+
+            output.innerHTML = resultHtml;
+            output.style.opacity = "1";
+          }, 200);
+        });
+      });
+    });
+  </script>
+    <script src="script.js"></script>
+</body>
+</html>
